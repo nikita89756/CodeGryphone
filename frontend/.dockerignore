@@ -1,0 +1,71 @@
+# ================================================
+# ================================================
+# Исключает ненужные файлы из Docker build context
+# для ускорения сборки и уменьшения размера образа
+# ================================================
+
+# Node.js зависимости (будут установлены в контейнере)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Системные файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Environment файлы
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Логи
+*.log
+logs/
+
+# Кэш
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Временные файлы
+tmp/
+temp/
+
+# Сборка (будет создана в контейнере)
+dist/
+build/
+
+# Тестирование
+coverage/
+.nyc_output/
+
+# Docker файлы (не нужны внутри контейнера)
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# README и документация
+README.md
+*.md
+
+# Прочие конфигурации
+.editorconfig
